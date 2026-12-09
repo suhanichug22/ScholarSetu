@@ -1,0 +1,58 @@
+# Dependencies and generated output
+node_modules/
+dist/
+build/
+coverage/
+.vite/
+.cache/
+.next/
+out/
+
+# Logs and local settings
+*.log
+logs/
+.env
+.envrc
+.env.*
+!.env.example
+*.local
+.DS_Store
+
+# Credentials and private keys
+.aws/
+.ssh/
+.npmrc
+.netrc
+credentials/
+secrets/
+credentials*.json
+secrets*.json
+service-account*.json
+serviceAccountKey*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+id_rsa*
+id_ed25519*
+
+# Database exports and local databases
+dump/
+dumps/
+backups/
+*.bson
+*.bson.gz
+*.sql
+*.sql.gz
+*.dump
+*.archive
+*.archive.gz
+*.sqlite*
+*.db
+*.db-*
+*.bak
+
+# Private document uploads
+**/uploads/*
+!**/uploads/.gitkeep

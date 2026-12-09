@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 600">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#123d2e"/>
+      <stop offset="1" stop-color="#326753"/>
+    </linearGradient>
+    <pattern id="weave" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 12 12 0l12 12-12 12Z" fill="none" stroke="#d4a853" stroke-opacity=".24"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h500v600H0z"/>
+  <circle cx="250" cy="193" r="120" fill="none" stroke="#d4a853" stroke-opacity=".36"/>
+  <circle cx="250" cy="193" r="96" fill="#d4a853"/>
+  <path fill="#708875" d="M0 348 125 222l90 76 125-116 160 146v272H0z"/>
+  <path fill="#285642" d="M0 345q80-74 177-12t165-2q85-56 158-31v300H0z"/>
+  <path fill="#123d2e" d="M0 430q94-97 215-35t285-45v250H0z"/>
+  <path fill="url(#weave)" d="M0 451q96-46 206-11t294-34v194H0z"/>
+  <path d="M250 600c-86-65-106-97-69-135 37-38 133-42 137-97 3-42-52-64-68-132" fill="none" stroke="#d4a853" stroke-width="3" stroke-dasharray="5 10"/>
+  <path fill="#f8f5ec" d="M250 239c-29-20-58-32-105-30v-75c45-2 76 12 105 36 29-24 60-38 105-36v75c-47-2-76 10-105 30Z"/>
+  <path d="M250 170v69m-87-81c26 0 49 9 70 23m-70-5c26 0 49 9 70 23m104-41c-26 0-49 9-70 23m70-5c-26 0-49 9-70 23" fill="none" stroke="#9b7838" stroke-width="2.5" stroke-linecap="round"/>
+  <g fill="#f8f5ec">
+    <path d="m120 111 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/>
+    <path d="m380 109 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z"/>
+    <circle cx="398" cy="161" r="3"/>
+    <circle cx="101" cy="175" r="2.5"/>
+  </g>
+</svg>
